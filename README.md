@@ -28,4 +28,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2460-apply-operations-to-an-array](https://github.com/PROJECTGHOST09/Leetcode/tree/master/2460-apply-operations-to-an-array) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/PROJECTGHOST09/Leetcode/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/PROJECTGHOST09/Leetcode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
